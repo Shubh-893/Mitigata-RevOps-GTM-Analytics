@@ -1,0 +1,1 @@
+PASS: pod bridges, deal-to-forecast roll-up, scenario ordering, rankings, disjoint lists, 50 targets, 20 drafts, 50 proposed pairs, historical validation and capacity/motion totals.

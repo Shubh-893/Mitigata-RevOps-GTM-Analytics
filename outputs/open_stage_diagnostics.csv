@@ -1,0 +1,51 @@
+﻿pod,stage,n,value_cr,stale_n,stale_cr,missing_or_past_close_n,no_active_owner_n
+Enterprise Pod,Lead,91,29.729175,36,13.5951,42,11
+Enterprise Pod,Meeting Fixed,95,31.079585,42,11.2726,67,15
+Enterprise Pod,Demo & Requirements,129,40.4864562,45,12.755,89,19
+Enterprise Pod,Questionnaire,60,19.60055,16,6.935,42,10
+Enterprise Pod,Scoping (Sales Ops),75,22.6919,27,8.443,53,17
+Enterprise Pod,Procurement,149,47.2643075,73,24.2523075,86,41
+Enterprise Pod,Negotiation,47,18.2045,21,7.47,30,7
+Enterprise Pod,Signed PO Received,7,2.964,0,0.0,3,5
+Enterprise Pod,Invoice Request,4,1.0375,0,0.0,2,3
+Enterprise Pod,Invoice Sent,13,3.276,0,0.0,8,3
+Mid-Market Pod,Lead,65,6.403,21,1.6355,28,6
+Mid-Market Pod,Meeting Fixed,87,7.27776,41,3.4195,46,9
+Mid-Market Pod,Demo & Requirements,127,11.63607,50,4.153,63,12
+Mid-Market Pod,Questionnaire,52,5.4652225,16,1.06,26,1
+Mid-Market Pod,Scoping (Sales Ops),59,4.3808,14,0.948,27,3
+Mid-Market Pod,Procurement,158,14.6816,82,7.61995,76,36
+Mid-Market Pod,Negotiation,43,3.81,12,1.1485,16,5
+Mid-Market Pod,Signed PO Received,12,1.2335,0,0.0,0,1
+Mid-Market Pod,Invoice Request,5,0.33,0,0.0,1,1
+Mid-Market Pod,Invoice Sent,8,0.8755,0,0.0,1,2
+SMB Pod,Lead,68,4.75496,33,1.079,35,3
+SMB Pod,Meeting Fixed,96,2.4695,67,1.7015,71,4
+SMB Pod,Demo & Requirements,128,4.01077,84,2.4945,91,13
+SMB Pod,Questionnaire,60,1.80164,33,0.951,33,3
+SMB Pod,Scoping (Sales Ops),58,1.722045,33,0.863,37,10
+SMB Pod,Procurement,172,5.5721475,94,3.52315,96,15
+SMB Pod,Negotiation,43,1.2005,32,0.95,33,6
+SMB Pod,Signed PO Received,6,0.3055,0,0.0,1,0
+SMB Pod,Invoice Request,6,0.186,0,0.0,3,0
+SMB Pod,Invoice Sent,8,0.316,0,0.0,5,0
+International Pod,Lead,47,7.7923383,17,4.3606095,17,0
+International Pod,Meeting Fixed,49,8.626693,14,1.0417685,21,0
+International Pod,Demo & Requirements,67,13.15302135,17,3.2081045,28,0
+International Pod,Questionnaire,28,3.0046985,6,0.385036,11,1
+International Pod,Scoping (Sales Ops),39,6.6701975,11,0.9205715,12,0
+International Pod,Procurement,91,11.652507,49,6.0365115,37,1
+International Pod,Negotiation,27,6.25598646,7,0.4657215,11,0
+International Pod,Signed PO Received,3,0.097585,0,0.0,0,0
+International Pod,Invoice Request,4,0.493058,1,0.278006,1,0
+International Pod,Invoice Sent,6,0.8535185,0,0.0,2,0
+Partnerships Pod,Lead,49,10.382355,17,2.5095,15,0
+Partnerships Pod,Meeting Fixed,50,7.9971625,21,2.506,25,0
+Partnerships Pod,Demo & Requirements,85,12.688375,21,3.0905,36,0
+Partnerships Pod,Questionnaire,40,6.4237275,8,1.074,14,0
+Partnerships Pod,Scoping (Sales Ops),39,5.18075,7,0.94875,14,0
+Partnerships Pod,Procurement,99,11.95786,35,4.31586,42,2
+Partnerships Pod,Negotiation,27,3.1846,9,0.961,13,0
+Partnerships Pod,Signed PO Received,7,0.551,0,0.0,1,0
+Partnerships Pod,Invoice Request,4,0.56,0,0.0,0,0
+Partnerships Pod,Invoice Sent,6,0.9485,0,0.0,0,0
